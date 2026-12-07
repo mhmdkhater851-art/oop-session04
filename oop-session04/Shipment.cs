@@ -12,6 +12,7 @@ namespace oop_session04
         private decimal deliveryFee;
         private DeliveryAddress destination;
 
+
         #region CTOR
         public Shipment(string? trackingCode)
         {
@@ -33,6 +34,7 @@ namespace oop_session04
         #endregion
 
         #region Property
+       
         public DeliveryAddress Destination
         {
             get { return destination; }
@@ -93,9 +95,9 @@ namespace oop_session04
             }
         }
 
-        public virtual decimal EstimatedCost
+        public abstract decimal EstimatedCost
         {
-            get { return DeliveryFee + (Weight * 5); }
+            get;
         }
         #endregion
 
@@ -109,10 +111,8 @@ namespace oop_session04
             }
 
         }
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
-        }
+        public abstract void PrintShipment();
+        
 
         public decimal UpdateWeight(decimal newWeight)
         {
