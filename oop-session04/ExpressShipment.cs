@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class ExpressShipment : Shipment, ITrackable
+    internal class ExpressShipment : Shipment, ITrackable , IInsurable
     {
         private decimal extraFee;
         public ExpressShipment(string? trackingCode, string? description, decimal weight, decimal deliveryFee, DeliveryAddress destination, decimal extraFee) : base(trackingCode, description, weight, deliveryFee, destination)

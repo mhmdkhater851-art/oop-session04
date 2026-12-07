@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class InternationalShipment : Shipment, ITrackable
+    internal class InternationalShipment : Shipment, ITrackable, IInsurable
     {
         private string? destinationcountry;
         private decimal customsfee;
