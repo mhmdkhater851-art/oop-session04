@@ -129,6 +129,10 @@
             deliveryCenter.AddShipment(internationalShipment);
             #endregion
 
+            #region Print all shipment details
+            deliveryCenter.PrintAllShipments(); 
+            #endregion
+
         }
     }
 }
