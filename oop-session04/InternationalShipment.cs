@@ -73,5 +73,14 @@ namespace oop_session04
             return "No Shipment";
         }
 
+        public decimal CalculateInsurance()
+        {
+            if (TrackingCode != null)
+            {
+                return EstimatedCost * 0.12m;
+            }
+            return 0m;
+        }
+
     }
 }
