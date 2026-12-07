@@ -15,11 +15,18 @@ namespace oop_session04
 
         }
 
+        public override decimal EstimatedCost
+        {
+            get { return DeliveryFee + (Weight * 5); }
+        }
+
+
         public override void PrintShipment()
         {
             Console.WriteLine("\n StandardShipment \n");
-            base.PrintShipment();
+            Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
             Console.WriteLine("\n-----------------------------------------------\n");
         }
+        
     }
 }

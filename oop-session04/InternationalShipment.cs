@@ -56,7 +56,7 @@ namespace oop_session04
         public override void PrintShipment()
         {
             Console.WriteLine("\n InternationalShipment \n");
-            base.PrintShipment();
+            Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
             Console.WriteLine($" DestinationCountry: {DestinationCountry} \n CustomsFee: {CustomsFee} EGP");
             Console.WriteLine("\n-----------------------------------------------\n");
         }
