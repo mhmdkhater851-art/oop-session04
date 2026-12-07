@@ -42,6 +42,8 @@
             // No, a class cannot inherit from multiple abstract classes -- Yes, it can implement multiple interfaces.
 
             #endregion
+
+
         }
     }
 }
