@@ -117,6 +117,18 @@
             InternationalShipment internationalShipment = CreateInternationalShipment();
             #endregion
 
+            #region Create a DeliveryCenter
+            DeliveryCenter deliveryCenter = new DeliveryCenter();
+            Console.WriteLine("Enter Delivery Center Name: ");
+            deliveryCenter.CenterName = Console.ReadLine()!;
+            #endregion
+
+            #region Add all shipments to the DeliveryCenter
+            deliveryCenter.AddShipment(standardShipment);
+            deliveryCenter.AddShipment(expressShipment);
+            deliveryCenter.AddShipment(internationalShipment);
+            #endregion
+
         }
     }
 }
