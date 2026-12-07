@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class Shipment
+    internal abstract class Shipment
     {
         private string? trackingCode;
         private string? description;
