@@ -130,7 +130,15 @@
             #endregion
 
             #region Print all shipment details
-            deliveryCenter.PrintAllShipments(); 
+            deliveryCenter.PrintAllShipments();
+            #endregion
+
+            #region Print the tracking status of every shipment.
+            deliveryCenter.PrintTrackingStatuses();
+            #endregion
+
+            #region Print the insurance cost of every shipment
+            deliveryCenter.PrintInsuranceCosts(); 
             #endregion
 
         }

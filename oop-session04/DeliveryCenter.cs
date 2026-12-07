@@ -103,8 +103,18 @@ namespace oop_session04
                     Console.WriteLine(trackable.GetTrackingStatus());
                 }
             }
-
-
         }
+
+        public void PrintInsuranceCosts()
+        {
+            for (int i = 0; i < shipments.Length; i++)
+            {
+                if (shipments[i] is IInsurable insurable)
+                {
+                    Console.WriteLine($"Shipment {shipments[i].TrackingCode} Insurance Cost: {insurable.CalculateInsurance()} EGP");
+                }
+            }
+        }
+
     }
 }
