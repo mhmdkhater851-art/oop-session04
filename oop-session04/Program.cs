@@ -168,7 +168,27 @@
             }
 
             #endregion
+            Console.Clear();
+            Console.WriteLine("\x1b[3J");
 
+            #region Expected Output
+
+            Console.WriteLine("====================================");
+            Console.WriteLine($"Delivery Center: {deliveryCenter.CenterName}");
+            Console.WriteLine("====================================");
+            deliveryCenter.PrintAllShipments();
+            Console.WriteLine("\nTracking Status\n");
+            deliveryCenter.PrintTrackingStatuses();
+            Console.WriteLine("\n====================================\n");
+            Console.WriteLine("\nInsurance\n");
+            deliveryCenter.PrintInsuranceCosts();
+            Console.WriteLine("\n====================================\n");
+            Console.WriteLine("\nInterface Polymorphism Demonstrated Successfully.");
+
+
+
+
+            #endregion
 
         }
     }
