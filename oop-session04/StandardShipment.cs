@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class StandardShipment : Shipment
+    internal class StandardShipment : Shipment, ITrackable
     {
         public StandardShipment(string? trackingCode) : base(trackingCode)
         {
@@ -27,6 +27,16 @@ namespace oop_session04
             Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
             Console.WriteLine("\n-----------------------------------------------\n");
         }
-        
+
+        public string GetTrackingStatus()
+        {
+            if (TrackingCode != null)
+            {
+                return $"Shipment {TrackingCode} is Ready.";
+            }
+            return "No Shipment";
+        }
+
+
     }
 }

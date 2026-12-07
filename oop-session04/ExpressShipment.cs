@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class ExpressShipment : Shipment
+    internal class ExpressShipment : Shipment, ITrackable
     {
         private decimal extraFee;
         public ExpressShipment(string? trackingCode, string? description, decimal weight, decimal deliveryFee, DeliveryAddress destination, decimal extraFee) : base(trackingCode, description, weight, deliveryFee, destination)
@@ -43,5 +43,15 @@ namespace oop_session04
             Console.WriteLine($" ExtraFee: {ExtraFee}");
             Console.WriteLine("\n-----------------------------------------------\n");
         }
+
+        public string GetTrackingStatus()
+        {
+            if (TrackingCode != null)
+            {
+                return $"Shipment {TrackingCode} is Out for Delivery.";
+            }
+            return "No Shipment";
+        }
+
     }
 }

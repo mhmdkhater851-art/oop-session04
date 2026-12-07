@@ -4,7 +4,7 @@ using System.Text;
 
 namespace oop_session04
 {
-    internal class InternationalShipment : Shipment
+    internal class InternationalShipment : Shipment, ITrackable
     {
         private string? destinationcountry;
         private decimal customsfee;
@@ -64,5 +64,14 @@ namespace oop_session04
         {
             Console.WriteLine($"Customs Report for {DestinationCountry}: Fee = {CustomsFee} EGP");
         }
+        public string GetTrackingStatus()
+        {
+            if (TrackingCode != null)
+            {
+                return $"Shipment {TrackingCode}has been Delivered.";
+            }
+            return "No Shipment";
+        }
+
     }
 }
