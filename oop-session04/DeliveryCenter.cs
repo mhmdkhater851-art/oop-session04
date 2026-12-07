@@ -93,5 +93,18 @@ namespace oop_session04
                 Console.WriteLine("No Shipments in stock");
             }
         }
+
+        public void PrintTrackingStatuses()
+        {
+            foreach (Shipment shipment in shipments)
+            {
+                if (shipment is ITrackable trackable)
+                {
+                    Console.WriteLine(trackable.GetTrackingStatus());
+                }
+            }
+
+
+        }
     }
 }
