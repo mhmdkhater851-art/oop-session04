@@ -138,8 +138,21 @@
             #endregion
 
             #region Print the insurance cost of every shipment
-            deliveryCenter.PrintInsuranceCosts(); 
+            deliveryCenter.PrintInsuranceCosts();
             #endregion
+            #region Store the shipment objects in an ITrackable[] array and print their tracking statuses.
+            ITrackable[] trackables =
+               {
+                standardShipment,
+                expressShipment,
+                internationalShipment
+            };
+            foreach (ITrackable trackable in trackables)
+            {
+                Console.WriteLine(trackable.GetTrackingStatus());
+            } 
+            #endregion
+
 
         }
     }
